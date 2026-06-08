@@ -55,6 +55,18 @@ The project includes:
 * Pairplots
 * Density Plots
 * PCA Cluster Visualization
+## Screenshots(Just imp stuff )
+
+<img width="515" height="353" alt="Screenshot 2026-06-08 223204" src="https://github.com/user-attachments/assets/62d07a42-3825-4acf-aae0-634f9bcf4dfe" />
+
+<img width="462" height="352" alt="Screenshot 2026-06-08 223213" src="https://github.com/user-attachments/assets/3d7bd103-5b02-4e30-95de-19686c873cdb" />
+
+<img width="442" height="349" alt="Screenshot 2026-06-08 223151" src="https://github.com/user-attachments/assets/5cb702b5-fd04-4018-b567-ad0c430d0ee1" />
+
+<img width="377" height="248" alt="Screenshot 2026-06-08 223126" src="https://github.com/user-attachments/assets/f473e1d8-e05a-4736-828a-376af71e77d1" />
+
+<img width="311" height="156" alt="Screenshot 2026-06-08 223140" src="https://github.com/user-attachments/assets/756dbbe9-20e5-4779-b78d-9586e7d2cc67" />
+
 
 ## Future Improvements
 
