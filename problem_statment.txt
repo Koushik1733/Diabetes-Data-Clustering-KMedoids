@@ -1,0 +1,17 @@
+Diabetes is a rapidly increasing global health concern, and early identification of high-risk individuals is essential for timely intervention. The PIMA Indians Diabetes dataset contains medical diagnostic measurements such as glucose levels, BMI, insulin levels, blood pressure, age, and hereditary factors, which can be used to understand patterns related to diabetes occurrence.
+
+The goal of this project is to perform descriptive analytics on the dataset to explore data quality, detect anomalies (such as zero or missing values), and understand the distribution of major medical indicators. Following data cleaning and preprocessing, unsupervised learning techniques will be applied to identify natural groupings among individuals based on their medical attributes.
+
+Because commonly used clustering algorithms like K-Means and DBSCAN were part of classroom discussions, this project employs K-Medoids clustering, an algorithm not covered in the syllabus, to form robust clusters using real data points as medoids. Additionally, Principal Component Analysis (PCA) will be used to reduce dimensionality and visualize cluster separation.
+
+This study aims to:
+
+Identify meaningful medical patterns through descriptive analytics.
+
+Form clusters of patients based on their health profiles.
+
+Compare cluster characteristics to understand risk patterns for diabetes.
+
+Demonstrate how K-Medoids provides a stable clustering alternative suited for medical data.
+
+By combining descriptive analysis with advanced clustering, the project seeks to uncover hidden structures in the dataset and contribute to better understanding of factors associated with diabetes.
